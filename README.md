@@ -1,5 +1,6 @@
 Trabalho Final: Implementação de Banco de Dados
 Sistema de Gerenciamento de Mercado de Pequeno Porte
+
 Este repositório contém a implementação completa do banco de dados relacional para um sistema de gerenciamento de mercado de pequeno porte, desenvolvido para a disciplina de Banco de Dados.
 
 Disciplina	Banco de Dados
