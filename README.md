@@ -13,7 +13,9 @@ SGBD Utilizado	PostgreSQL
 O repositório está organizado para que o ambiente de banco de dados possa ser replicado de forma rápida e sequencial, conforme a etapa de desenvolvimento do projeto.
 
 02_criacao_banco_etp1.sql	| Script DDL para a criação de todas as tabelas, chaves primárias/estrangeiras e índices. |	Criação do Schema.
+
 02_povoamento_etp1.sql	| Script DML contendo as instruções INSERT INTO para popular o banco de dados.	| 100+ tuplas inseridas em cada relação.
+
 03_consultas_etp1.sql	| Script DML com as 10+ consultas complexas e úteis para o sistema.	| Consultas Solicitadas.
 
 Documentação Visual | Diagrama logico:
